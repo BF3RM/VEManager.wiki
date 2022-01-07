@@ -26,8 +26,6 @@ VEManager:FadeOut
 
 VEManager:Lerp
 
-VEManager:Crossfade
-
 ## Client
 
 \_\_init\_\_.lua | General
