@@ -77,7 +77,7 @@ VEManager:Lerp
 
 Modules that can be loaded with VEManager to expand its features while keeping its core features intact.
 
-## Client \ Modules \ CinematicTools
+## Client \ Modules \ CinematicTools (Module has migrated to VEEditor)
 
 cinematictools.lua | General
 
