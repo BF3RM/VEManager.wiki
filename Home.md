@@ -36,7 +36,7 @@ VEManager:Lerp
 
 \_\_init\_\_.lua | User Functions | g\_VEManagerClient:
 
-- RegisterPreset( **id,**** preset**) – _Decodes JSON preset into lua table_
+- RegisterPreset( **id**, **preset** ) – _Decodes JSON preset into lua table_
   - **id** : _preset name defined in preset JSON string_
   - **preset** : _preset JSON string (through GetPreset() function)_
 - EnablePreset( **id** ) – _Enables a preset and makes it visible_
