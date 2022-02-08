@@ -14,6 +14,8 @@ VEManager:EnablePreset
 
 VEManager:DisablePreset
 
+VEManager:PresetsLoaded
+
 VEManager:SetVisibility
 
 VEManager:UpdateVisibility
